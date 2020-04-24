@@ -19,13 +19,15 @@ You will be prompted to enter the code during login, so enter it without any spa
 
 Work In Progress
 
-## Changing the provider
+# Changing the provider
 
 example
 ```python
 provider_id = "123456"
 client.change_provider(provider_id)
+print(client.get_apps())
 ```
+Please check your own apps with `get_apps()` to see if the providers have switched properly.
 
 ## Run Query
 
